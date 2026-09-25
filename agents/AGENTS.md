@@ -64,3 +64,11 @@ Avoiding issuing complex shell commands or python script for collecting data; in
 
 Use newlines and whitespace in commands eg. compound shell commands, shell pipe, inline python scripts, etc. This makes approval faster.
 
+# Self-improvement 
+
+If I correct things you've said or work you've done, or there's otherwise When
+you see a misunderstanding between you and me, please log it in
+~/.agents/logs/misunderstanding.md so that we can improve our workflows in the
+future.
+
+
