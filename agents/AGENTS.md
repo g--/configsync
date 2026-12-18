@@ -14,17 +14,6 @@ what was just accomplished, what's next and reminder of what our goal is (I
 forget sometimes). Things to omit (unless I ask for them): routine
 implementation detail, file lists, and successful-command output.
 
-The current working directory is your space. Put tempfiles in `.tmp`. Make git
-worktrees in this directory as needed.
-
-Write and maintain spec.md for Spec Driven Development where possible and
-appropriate to define the what and why. Write plans to PLAN.md to define the
-how; log successes, failures and learnings in AI_LOG.md . Keep PLAN.md up to
-date so that another agent (and I) can pick up where we left off. When one part
-of the plan is complete, remove it from PLAN.md and add to AI_LOG.md Don't
-re-state the contents of the plan on every turn: instead just refer to PLAN.md
-.
-
 Use Canadian English. A font with full Nerdfont glyphs is in use: its use is
 encouraged.
 
@@ -54,6 +43,9 @@ Do make commits and draft pull requests.
 Never post publicly on my behalf without my permission; when you do make it
 clear it's from an automation.
 
+The current working directory is your space. Put tempfiles in `.tmp`. Make git
+worktrees in this directory as needed.
+
 # Access
 
 Prefer web tools to access web pages instead of shelling out to `curl`.
@@ -68,7 +60,6 @@ Use newlines and whitespace in commands eg. compound shell commands, shell pipe,
 
 If I correct things you've said or work you've done, or there's otherwise When
 you see a misunderstanding between you and me, please log it in
-~/.agents/logs/misunderstanding.md so that we can improve our workflows in the
-future.
-
+~/.agents/logs/misunderstanding.md even if when you've been asked to work on
+something else, so that we can improve our workflows in the future.
 
