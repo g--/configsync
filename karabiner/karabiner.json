@@ -151,6 +151,31 @@
                         ]
                     },
                     {
+                        "description": "Hyper+H / Hyper+A: Switch to Herdr",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "h",
+                                    "modifiers": {
+                                        "mandatory": ["command", "option", "control", "shift"]
+                                    }
+                                },
+                                "to": [{ "shell_command": "open -a Herdr" }],
+                                "type": "basic"
+                            },
+                            {
+                                "from": {
+                                    "key_code": "a",
+                                    "modifiers": {
+                                        "mandatory": ["command", "option", "control", "shift"]
+                                    }
+                                },
+                                "to": [{ "shell_command": "open -a Herdr" }],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
                         "description": "Hyper+N / Hyper+G: Switch to Logseq",
                         "manipulators": [
                             {
