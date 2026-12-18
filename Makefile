@@ -2,8 +2,15 @@
 update:
 	git pull
 
+# Herdr writes runtime state beside config, so link only these user-owned files.
+.PHONY: link_herdr_config
+link_herdr_config:
+	@mkdir -p ~/.config/herdr-app
+	@ln -sfn ~/.gsync/herdr-app/settings.json ~/.config/herdr-app/settings.json
+	@ln -sfn ~/.gsync/herdr-app/keys.$(shell uname -s).json ~/.config/herdr-app/keys.json
+
 .PHONY: install
-install:
+install: link_herdr_config
 	@mkdir -p ~/.gnupg
 	@chmod og-rx ~/.gnupg
 	@[ -e ~/.gnupg/gpg-agent.conf ] || ln -s ~/.gsync/gpg-agent.conf ~/.gnupg/
